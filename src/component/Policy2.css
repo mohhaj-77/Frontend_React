@@ -1,0 +1,30 @@
+.policy {
+  display: flex;
+    position: relative;       /* لازم للتمركز المطلق للعنصر الأوسط */
+
+  justify-content: space-between; /* توزيع العناصر يمين - وسط - يسار */
+  align-items: center; /* محاذاة عمودية */
+  padding: 20px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+}
+
+/* أزل الـ ; بعد الأقواس — هذا خطأ في CSS */
+.policy div {
+  flex: 1;               /* يجعل كل قسم يأخذ نفس العرض */
+  text-align: center;
+  padding: 10px;
+}
+
+/* تخصيص بسيط */
+.left_thinking {
+  background-color: #d1e7dd;
+}
+
+.middle_basic {
+  background-color: #fff3cd;
+}
+
+.right_imp {
+  background-color: #f8d7da;
+}

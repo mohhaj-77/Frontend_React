@@ -1,0 +1,93 @@
+.policy {
+  position:relative;       /* لازم للتمركز المطلق للعنصر الأوسط */
+  display: flex;
+  justify-content: space-between; /* left & right في الأطراف */
+  align-items: center;
+  width: 100%;              /* تأكد أن الحاوية تأخذ العرض الكامل المتاح */
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #f5f5f5;
+  gap: 10px;
+}
+
+/* left & right ستكونان عناصر فليكس عادية */
+.left_thinking,
+.right_imp {
+  min-width: 120px;   /* عرض أدنى حسب الحاجة */
+  max-width: 30%;     /* تحكم بالعرض إذا أردت */
+  padding: 10px;
+  text-align: left;   /* left يحاذي النص لليسار */
+  box-sizing: border-box;
+}
+
+/* right تريد النص في اليمين */
+.right_imp {
+  text-align: right;
+}
+
+/* middle يتم وضعه مطلقًا وبالتالي متمركز تمامًا */
+.middle_basic {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 20px;
+  text-align: center;
+  /* اختياري - مظهر */
+  background: transparent; /* أو لون خفيف */
+  pointer-events: none; /* يمنع middle من اعتراض النقرات إذا أردت أن تكون عناصر اليسار/اليمين قابلة للنقر */
+}
+
+/* إذا أردت أن يكون النص داخل middle قابلًا للنقر (مثلاً رابط)،اجعل pointer-events:auto */
+.middle_basic * { pointer-events: auto; }
+
+/* تحسين المظهر */
+.left_thinking, .right_imp, .middle_basic {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+/* استجابة للشاشات الصغيرة: يصبحون عموديًا */
+@media (max-width: 700px) {
+  .policy {
+    display: block;
+    text-align: center;
+  }
+
+  .left_thinking, .middle_basic, .right_imp {
+    position: static;
+    transform: none;
+    width: 100%;
+    max-width: none;
+    margin-bottom: 12px;
+    text-align: center;
+    pointer-events: auto;
+  }
+}
+
+
+.thinking_images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.thinking_images img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.left_thinking p{
+border:black 1px solid;
+padding:10px;
+border-radius:8px;
+background-color:#e0e0e0;
+
+}
+
+.thinking_images{
+background-image: url("/fotos/alsharaaWallpaper.jpg");
+
+}

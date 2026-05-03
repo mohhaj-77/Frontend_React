@@ -1,0 +1,227 @@
+header{
+margin-top: 0px;
+margin-left: 0px;
+background-color: hsl(0, 0%, 47%) ;
+
+}
+header.row h5{
+color:blue;
+font-size: 20px;
+margin:10px 0px;
+padding-bottom: 10PX ;
+
+}
+header h2{
+    color:rgb(24, 26, 32);
+    font-weight: bold;
+    padding-bottom: 20PX ;
+
+
+}
+.box img{
+padding-left: 750px;
+margin-right: 10px;
+margin:5px;
+display:block;
+border-bottom-left-radius:100%;
+animation: fmov 5s infinite alternate-reverse;
+-moz-animation: fmov 5s infinite alternate-reverse;
+-o-animation: fmov 5s infinite alternate-reverse;
+-webkit-animation: fmov 5s infinite alternate-reverse;
+
+}
+header .roww button{
+   border: 4px;
+   font-size: 30px;
+   background-color: rgb(15, 15, 15);
+   border-radius: 10px;
+   border-bottom-color: dimgrey;
+   border-color: rgb(15, 15, 15);
+    opacity:.8;
+animation: mover 1s infinite alternate;
+-moz-animation: mover 1s infinite alternate;
+-o-animation: mover 1s infinite alternate;
+-webkit-animation: mover 1s infinite alternate;
+}
+header .roww button a{
+    color:rgb(12, 188, 240) !important;
+}
+
+
+@keyframes mover{
+    0%{
+        transform: translateX(-10px);
+    }
+    
+    100%{
+        transform: translateX(0px);
+
+    }     
+}
+@-o-keyframes mover{
+    0%{
+        transform: translateX(-10px);
+    }
+    
+    100%{
+        transform: translateX(0px);
+
+    }     
+}
+@-moz-keyframes mover{
+    0%{
+        transform: translateX(-10px);
+    }
+    
+    100%{
+        transform: translateX(0px);
+
+    }     
+}
+@-webkit-keyframes mover{
+    0%{
+        transform: translateX(-10px);
+    }
+    
+    100%{
+        transform: translateX(0px);
+
+    }     
+}
+@keyframes fmov{
+    0%{
+        transform: translateY(-20px);
+    }
+    50%{
+        transform: translateX(40px);
+    }
+       
+    100%{
+        transform: translateY(0px);
+
+    }   
+}
+@-moz-keyframes fmov{
+    0%{
+        transform: translateY(-20px);
+    }
+    50%{
+        transform: translateX(40px);
+    }
+       
+    100%{
+        transform: translateY(0px);
+
+    }   
+}
+@-webkit-keyframes fmov{
+    0%{
+        transform: translateY(-20px);
+    }
+    50%{
+        transform: translateX(40px);
+    }
+       
+    100%{
+        transform: translateY(0px);
+
+    }   
+}
+@-o-keyframes fmov{
+    0%{
+        transform: translateY(-20px);
+    }
+    50%{
+        transform: translateX(40px);
+    }
+       
+    100%{
+        transform: translateY(0px);
+
+    }   
+}
+@keyframes sbm{
+    0%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(15px);
+    }
+}
+
+@-webkit-keyframes sbm{
+    0%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(15px);
+    }
+}
+
+@-o-keyframes sbm{
+    0%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(15px);
+    }
+}
+
+@-moz-keyframes sbm{
+    0%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(15px);
+    }
+}
+
+header box{
+    position:relative;
+    max-width: 100%;
+    height:auto;
+    }
+
+header svg{
+color:rgb(24, 26, 32);
+font-size: 80px;
+position: absolute;
+left:10%;
+top:50%;
+animation: sbm 3s infinite alternate;
+-moz-animation: sbm 3s infinite alternate;
+-o-animation: sbm 3s infinite alternate;
+-webkit-animation: sbm 3s infinite alternate;
+}
+.time{
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+
+    
+}
+.time button{
+padding: 10px 18px;
+font-size: 16px;
+border-color: silver;
+border-radius: 5px;
+border: 1px;
+border-color: #333;
+cursor:help ;
+transition: 0.3s;
+
+
+}
+
+.Time button:hover {
+  background-color: #333;
+}
+
+.Time p {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  background: hsl(0, 0%, 47%);
+  padding: 10px 16px;
+  border-radius: 6px;
+}

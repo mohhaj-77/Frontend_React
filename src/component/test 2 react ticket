@@ -1,0 +1,34 @@
+import React from "react";
+
+export default function App() {
+  return (
+    <div className="min-h-screen flex items-center justify-center bg-gray-100">
+      <div className="bg-white border-2 border-dashed border-gray-800 rounded-2xl shadow-lg w-96 overflow-hidden">
+        
+        {/* Ticket Header */}
+        <div className="bg-green-600 text-white text-center py-6">
+          <h2 className="text-2xl font-bold">Concert Ticket</h2>
+          <p className="text-sm">Live Music Night</p>
+        </div>
+        
+        {/* Ticket Body */}
+        <div className="p-6">
+          <div className="mb-2"><span className="font-semibold w-20 inline-block">Name:</span> John Doe</div>
+          <div className="mb-2"><span className="font-semibold w-20 inline-block">Date:</span> 12 Oct 2025</div>
+          <div className="mb-2"><span className="font-semibold w-20 inline-block">Time:</span> 7:00 PM</div>
+          <div className="mb-2"><span className="font-semibold w-20 inline-block">Seat:</span> A15</div>
+          <div className="mb-2"><span className="font-semibold w-20 inline-block">Price:</span> $50</div>
+          
+          {/* QR Code */}
+          <div className="flex justify-center mt-6">
+            <img
+              src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=Ticket12345"
+              alt="QR Code"
+              className="w-32"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

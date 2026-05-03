@@ -1,0 +1,45 @@
+
+
+.ticket{
+
+    border: 1px solid #aaa;
+    border-radius: 10px;
+    width: 700px;
+    height:400px;
+    margin: 10px auto;
+    padding: 20px;
+    box-shadow: 0 0 10px rbg(0,0,0,.1);
+text-align: center;
+background-color: blanchedalmond;
+/*display: inline-flexbox; */
+}
+
+.ticket h2 {
+text-align: center;
+ margin-up: 10px;
+
+text-colors: blue; 
+
+}
+
+.ticket p{
+margin: 10px;
+text-align: center;
+
+}
+.note p{
+margin: 30px;
+text-align: center;
+
+}
+
+.img{
+    inline-size: 100px;
+    block-size:300px;
+    margin:auto;
+    padding: 10px;
+    text-align: center;
+    display:block;
+    
+}
+

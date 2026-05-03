@@ -1,0 +1,206 @@
+/* احفظ الملف باسمه E2_Tickets.css */
+
+.All{
+  background-color: rgb(154, 204, 207);
+  background-size: cover;
+  background-position: center;
+}
+
+
+.swiper {
+  width: 100%;
+  max-width: 900px; 
+  margin: 0 auto;
+  padding: 2rem 0;
+  position: relative;
+}
+
+.swiper-slide {
+  border-radius: 1rem;
+  overflow: hidden;
+  position: relative;
+}
+
+/* الصورة - لاحظ لا تحتاج !important إذا حذفت h-72 من JSX */
+.swiper-slide img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.swiper-slide:hover img {
+  transform: scale(1.05);
+}
+
+/* Overlay الآن يستهدف class overlay */
+.swiper-slide .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  padding: 1rem 1.5rem;
+  text-align: left;
+  transition: background 0.3s ease;
+}
+
+/* نصوص Overlay */
+.swiper-slide .overlay .overlay-title {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.swiper-slide .overlay .overlay-desc {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.swiper-slide:hover .overlay {
+  background: rgba(0,0,0,0.7);
+}
+
+/* أسهم و pagination كما سبق */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #fff;
+  background: rgba(0,0,0,0.4);
+  padding: 0.5rem;
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: background 0.3s ease;
+}
+
+.swiper-pagination-bullet {
+  background: rgba(255,255,255,0.5);
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .swiper-slide img { height: 300px; }
+  .swiper-slide .overlay .overlay-title { font-size: 1.2rem; }
+  .swiper-slide .overlay .overlay-desc { font-size: 0.9rem; }
+}
+
+/*.Sub_pl{
+
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height:max-content;
+ width: 100%;
+  max-width: 800px;
+  border-radius: 12px;
+  overflow: hidden;
+  mask-repeat: block;
+    
+}
+
+.Sub_pl p{
+color:#FF7F50;
+text-align: center;
+font-size: 1rem;
+padding:  10px;;
+border-radius: 10px;
+overflow: hidden;
+ z-index:2; 
+}
+
+.blur {
+  position: absolute;
+  padding: 12px 18px;
+
+  backdrop-filter: blur(8px); /* التغبيش 
+  -webkit-backdrop-filter: blur(8px);
+
+  background: rgba(0, 0, 0, 0.3); /* لون خفيف فوق البلور 
+  color: #fff;
+
+  border-radius: 10px;
+    z-index: 1; /* فوق الطبقة الوهمية 
+
+}
+
+
+
+.fake_layer img {
+  content: "";
+  position: relative;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 0; /* خلف كل شيء 
+   display: block;
+  height: auto;
+
+}
+  */
+
+  .Sub_pl {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.Sub_pl .cover_img {
+
+  position: relative;
+
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+.blur {
+  position: absolute;
+  top: 50%;  /* الحافة العلوية للعنصر عند النسبة المعطاه*/
+  left: 50%;
+  transform: translate(-50%, -50%); /*يحرك العنصر للخلف بمقدار نصف عرضه ونصف ارتفاعه.*/
+
+  width: 85%;
+  height: 80%; /* أو حجم جزئي للبلور */
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.25); /* لون شبه شفاف */
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  color: #fff;
+  border-radius: 12px;
+  overflow-y: auto; /* للتمرير إذا النص طويل */
+}
+
+.swiper-slide .overlay h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.swiper-slide .overlay p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+
+@media (max-width: 768px) { /*small screens settings*/
+  .swiper-slide img {
+    height: 300px;
+  }
+
+  .swiper-slide .overlay h3 {
+    font-size: 1.2rem;
+  }
+
+  .text p {
+    font-size: 0.9rem;
+    color: chocolate;
+  }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticket Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .ticket {
+      background: #fff;
+      width: 350px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      overflow: hidden;
+      border: 2px dashed #333;
+    }
+
+    .ticket-header {
+      background: #4CAF50;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .ticket-header h2 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .ticket-body {
+      padding: 20px;
+    }
+
+    .info {
+      margin-bottom: 10px;
+    }
+
+    .info span {
+      font-weight: bold;
+      display: inline-block;
+      width: 90px;
+    }
+
+    .qr {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .qr img {
+      width: 120px;
+    }
+  </style>
+</head>
+<body>
+  <div class="ticket">
+    <div class="ticket-header">
+      <h2>Concert Ticket</h2>
+      <p>Live Music Night</p>
+    </div>
+    <div class="ticket-body">
+      <div class="info"><span>Name:</span> John Doe</div>
+      <div class="info"><span>Date:</span> 12 Oct 2025</div>
+      <div class="info"><span>Time:</span> 7:00 PM</div>
+      <div class="info"><span>Seat:</span> A15</div>
+      <div class="info"><span>Price:</span> $50</div>
+      <div class="qr">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=Ticket12345" alt="QR Code">
+      </div>
+    </div>
+  </div>
+</body>
+</html>
