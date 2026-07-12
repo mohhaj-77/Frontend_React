@@ -6,9 +6,20 @@ const Policy = () => {
   const [images, setImages] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:3000/api/images")
-      .then(res => res.json())
-      .then(data => setImages(data));
+    const apiBase = process.env.REACT_APP_API_BASE_URL || "";
+
+    fetch(`${apiBase}/api/images`)
+      .then(res => {
+        if (!res.ok) {
+          throw new Error(`Request failed with status ${res.status}`);
+        }
+        return res.json();
+      })
+      .then(data => setImages(Array.isArray(data) ? data : []))
+      .catch(err => {
+        console.error("Failed to load images:", err);
+        setImages([]);
+      });
   }, []);
 
 return(
