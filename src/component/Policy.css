@@ -91,3 +91,7 @@ background-color:#e0e0e0;
 background-image: url("/fotos/alsharaaWallpaper.jpg");
 
 }
+.policy_error {
+  color: #b00020;
+  font-weight: bold;
+}
